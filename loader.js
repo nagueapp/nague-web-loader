@@ -1,16 +1,6 @@
 // Function to handle the loader's behavior
 function handleLoader() {
-    // Check if the current URL contains the payment page paths
-    const currentPath = window.location.pathname;
-    if (currentPath.includes('/pago-ok') || currentPath.includes('/pago-ko')) {
-        // If it's a payment page, find the loader overlay and hide it immediately
-        const existingOverlay = document.getElementById('loader');
-        if (existingOverlay) {
-            existingOverlay.style.display = 'none';
-        }
-        console.log('Loader disabled on this page.');
-        return; // Exit the function
-    }
+
 
     // --- This part runs ONLY on pages that are not /pago-ok or /pago-ko ---
 
@@ -50,7 +40,7 @@ function handleLoader() {
         renderer: 'svg',
         loop: true,
         autoplay: true,
-        path: 'https://cargamixta.github.io/puntocubano-web-loader/imagen_red.json',
+        path: 'https://nagueapp.github.io/nague-web-loader/imagen_red.json',
     });
 
     // Set a timeout to hide the loader after a few seconds.
